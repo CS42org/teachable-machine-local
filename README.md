@@ -6,7 +6,7 @@ The window shows the full webcam picture. A dashed square marks the part the mod
 
 ## Run it
 
-You need a webcam and Python 3.8 to 3.11. The versions in `requirements.txt` are fixed on purpose: newer TensorFlow versions often fail to open the `keras_model.h5` file that Teachable Machine exports.
+You need a webcam and Python 3.9 to 3.11. The versions in `requirements.txt` are fixed on purpose: newer TensorFlow versions often fail to open the `keras_model.h5` file that Teachable Machine exports.
 
 ```bash
 git clone https://github.com/CS42org/teachable-machine-local.git
